@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "name": "Chaînage horizontal 4 m",
+      "category": "Béton armé",
+      "file": "components/chainage-h-400.mscomp",
+      "sha256": "c2d397097fac37c2ddf37f65e8c779161ae7c54bf01bc8607e0b6e991ffb759e",
+      "size": 127415,
+      "description": "Chaînage horizontal béton armé 20×20×400 cm avec ferraillage 4 fers HA12 + cadres HA8.",
+      "author": "Astigmata"
+    },
+    {
+      "name": "Escalier béton 2.20 m (cave/garage)",
+      "category": "Escalier",
+      "file": "components/escalier-220-cave.mscomp",
+      "sha256": "6d9101c3f494e39eda713bbfe76bec0de424204a415a2b855c9be0b952bb3c45",
+      "size": 44952,
+      "description": "Escalier droit 2.20 m, idéal accès cave ou garage. Calculé selon Blondel.",
+      "author": "Astigmata"
+    },
+    {
+      "name": "Parpaing creux 50×20×20",
+      "category": "Maçonnerie",
+      "file": "components/parpaing-50-20-20.mscomp",
+      "sha256": "19a6b6b331afc1e55f748ec9540d1c6577551ee12649c7102c0278896f056b09",
+      "size": 2021,
+      "description": "Parpaing creux 50×20×20 cm, format standard maçonnerie FR. ~10 unités/m² de mur.",
+      "author": "Astigmata"
+    }
+  ]
+}
